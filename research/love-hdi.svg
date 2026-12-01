@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-labelledby="title desc">
+<title id="title">Human Development Index, India and China, 1990 to 2025</title>
+<desc id="desc">Line chart with a vertical axis from 0.40 to 0.85. China's HDI rises from 0.492 in 1990 to 0.813 in 2025. India's rises from 0.436 to 0.700. The gap widens from 0.056 to 0.113. A zero-based inset compares endpoint values.</desc>
+<rect width="1000" height="600" fill="#fff1e5"/>
+<text x="82" y="52" font-family="Georgia,serif" font-size="27" fill="#171717">Human Development Index, 1990–2025</text>
+<text x="82" y="82" font-family="Arial,sans-serif" font-size="14" fill="#666">UNDP series · vertical axis begins at 0.40</text>
+<g stroke="#d8cfc8" stroke-width="1">
+<line x1="110" y1="130" x2="880" y2="130"/><line x1="110" y1="185" x2="880" y2="185"/><line x1="110" y1="240" x2="880" y2="240"/><line x1="110" y1="295" x2="880" y2="295"/><line x1="110" y1="350" x2="880" y2="350"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="13" fill="#666" text-anchor="end">
+<text x="96" y="135">0.85</text><text x="96" y="190">0.75</text><text x="96" y="245">0.65</text><text x="96" y="300">0.55</text><text x="96" y="355">0.45</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="13" fill="#666" text-anchor="middle">
+<text x="125" y="382">1990</text><text x="310" y="382">2000</text><text x="495" y="382">2010</text><text x="680" y="382">2020</text><text x="865" y="382">2025</text>
+</g>
+<polyline points="125,327 310,268 495,207 680,165 865,150" fill="none" stroke="#8b4b32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="125,358 310,320 495,274 680,239 865,213" fill="none" stroke="#315d78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#8b4b32"><circle cx="125" cy="327" r="5"/><circle cx="865" cy="150" r="5"/></g>
+<g fill="#315d78"><circle cx="125" cy="358" r="5"/><circle cx="865" cy="213" r="5"/></g>
+<g font-family="Arial,sans-serif" font-size="14" font-weight="700">
+<text x="145" y="316" fill="#8b4b32">China 0.492</text><text x="145" y="355" fill="#315d78">India 0.436</text>
+<text x="850" y="133" text-anchor="end" fill="#8b4b32">China 0.813</text><text x="850" y="236" text-anchor="end" fill="#315d78">India 0.700</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="13" fill="#623b2a">
+<text x="455" y="169">Gap: 0.056 → 0.113</text>
+</g>
+<line x1="82" y1="412" x2="918" y2="412" stroke="#c9bdb4"/>
+<text x="82" y="444" font-family="Georgia,serif" font-size="20" fill="#171717">Zero-based endpoint comparison</text>
+<text x="82" y="466" font-family="Arial,sans-serif" font-size="12" fill="#666">Bars below use a 0.00 baseline (scale 0–0.90).</text>
+<g font-family="Arial,sans-serif" font-size="13" fill="#666">
+<text x="82" y="505">1990</text><text x="82" y="550">2025</text>
+</g>
+<g>
+<rect x="160" y="486" width="420" height="16" rx="2" fill="#8b4b32"/><rect x="160" y="506" width="372" height="16" rx="2" fill="#315d78"/>
+<rect x="160" y="531" width="694" height="16" rx="2" fill="#8b4b32"/><rect x="160" y="551" width="598" height="16" rx="2" fill="#315d78"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="12" fill="#333">
+<text x="590" y="499">China 0.492</text><text x="542" y="519">India 0.436</text><text x="864" y="544">China 0.813</text><text x="768" y="564">India 0.700</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="12" fill="#8b4b32">
+<text x="82" y="590">Source: UNDP, Human Development Report 2026, Statistical Annex, Table 2.</text>
+</g>
+</svg>
