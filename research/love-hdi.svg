@@ -36,7 +36,7 @@
 <rect x="160" y="531" width="379.4" height="16" rx="2" fill="#8b4b32"/><rect x="160" y="551" width="326.7" height="16" rx="2" fill="#315d78"/>
 </g>
 <g font-family="Arial,sans-serif" font-size="12" fill="#333">
-<text x="590" y="499">China 0.492</text><text x="542" y="519">India 0.436</text><text x="864" y="544">China 0.813</text><text x="768" y="564">India 0.700</text>
+<text x="398" y="499">China 0.492</text><text x="372" y="519">India 0.436</text><text x="548" y="544">China 0.813</text><text x="495" y="564">India 0.700</text>
 </g>
 <g font-family="Arial,sans-serif" font-size="12" fill="#8b4b32">
 <text x="82" y="590">Source: UNDP, Human Development Report 2026, Statistical Annex, Table 2.</text>
