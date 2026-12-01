@@ -32,8 +32,8 @@
 <text x="82" y="505">1990</text><text x="82" y="550">2025</text>
 </g>
 <g>
-<rect x="160" y="486" width="420" height="16" rx="2" fill="#8b4b32"/><rect x="160" y="506" width="372" height="16" rx="2" fill="#315d78"/>
-<rect x="160" y="531" width="694" height="16" rx="2" fill="#8b4b32"/><rect x="160" y="551" width="598" height="16" rx="2" fill="#315d78"/>
+<rect x="160" y="486" width="229.6" height="16" rx="2" fill="#8b4b32"/><rect x="160" y="506" width="203.5" height="16" rx="2" fill="#315d78"/>
+<rect x="160" y="531" width="379.4" height="16" rx="2" fill="#8b4b32"/><rect x="160" y="551" width="326.7" height="16" rx="2" fill="#315d78"/>
 </g>
 <g font-family="Arial,sans-serif" font-size="12" fill="#333">
 <text x="590" y="499">China 0.492</text><text x="542" y="519">India 0.436</text><text x="864" y="544">China 0.813</text><text x="768" y="564">India 0.700</text>
