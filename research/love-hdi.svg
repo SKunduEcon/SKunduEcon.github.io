@@ -6,21 +6,21 @@
 <text x="82" y="52" font-family="Georgia,serif" font-size="27" fill="#171717">Human Development Index, 1990–2025</text>
 <text x="82" y="82" font-family="Arial,sans-serif" font-size="14" fill="#666">UNDP series · vertical axis begins at 0.40</text>
 <g stroke="#d8cfc8" stroke-width="1">
-<line x1="110" y1="130" x2="880" y2="130"/><line x1="110" y1="185" x2="880" y2="185"/><line x1="110" y1="240" x2="880" y2="240"/><line x1="110" y1="295" x2="880" y2="295"/><line x1="110" y1="350" x2="880" y2="350"/>
+<line x1="110" y1="130" x2="880" y2="130"/><line x1="110" y1="179" x2="880" y2="179"/><line x1="110" y1="228" x2="880" y2="228"/><line x1="110" y1="277" x2="880" y2="277"/><line x1="110" y1="326" x2="880" y2="326"/><line x1="110" y1="350" x2="880" y2="350"/>
 </g>
 <g font-family="Arial,sans-serif" font-size="13" fill="#666" text-anchor="end">
-<text x="96" y="135">0.85</text><text x="96" y="190">0.75</text><text x="96" y="245">0.65</text><text x="96" y="300">0.55</text><text x="96" y="355">0.45</text>
+<text x="96" y="135">0.85</text><text x="96" y="184">0.75</text><text x="96" y="233">0.65</text><text x="96" y="281">0.55</text><text x="96" y="331">0.45</text><text x="96" y="355">0.40</text>
 </g>
 <g font-family="Arial,sans-serif" font-size="13" fill="#666" text-anchor="middle">
 <text x="125" y="382">1990</text><text x="310" y="382">2000</text><text x="495" y="382">2010</text><text x="680" y="382">2020</text><text x="865" y="382">2025</text>
 </g>
-<polyline points="125,327 310,268 495,207 680,165 865,150" fill="none" stroke="#8b4b32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="125,358 310,320 495,274 680,239 865,213" fill="none" stroke="#315d78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<g fill="#8b4b32"><circle cx="125" cy="327" r="5"/><circle cx="865" cy="150" r="5"/></g>
-<g fill="#315d78"><circle cx="125" cy="358" r="5"/><circle cx="865" cy="213" r="5"/></g>
+<polyline points="125,305 310,253 495,199 680,161 865,148" fill="none" stroke="#8b4b32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="125,332 310,299 495,258 680,227 865,203" fill="none" stroke="#315d78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#8b4b32"><circle cx="125" cy="305" r="5"/><circle cx="865" cy="148" r="5"/></g>
+<g fill="#315d78"><circle cx="125" cy="332" r="5"/><circle cx="865" cy="203" r="5"/></g>
 <g font-family="Arial,sans-serif" font-size="14" font-weight="700">
-<text x="145" y="316" fill="#8b4b32">China 0.492</text><text x="145" y="355" fill="#315d78">India 0.436</text>
-<text x="850" y="133" text-anchor="end" fill="#8b4b32">China 0.813</text><text x="850" y="236" text-anchor="end" fill="#315d78">India 0.700</text>
+<text x="145" y="294" fill="#8b4b32">China 0.492</text><text x="145" y="346" fill="#315d78">India 0.436</text>
+<text x="850" y="132" text-anchor="end" fill="#8b4b32">China 0.813</text><text x="850" y="223" text-anchor="end" fill="#315d78">India 0.700</text>
 </g>
 <g font-family="Arial,sans-serif" font-size="13" fill="#623b2a">
 <text x="455" y="169">Gap: 0.056 → 0.113</text>
