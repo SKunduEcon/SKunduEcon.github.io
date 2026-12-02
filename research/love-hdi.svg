@@ -19,7 +19,7 @@
 <g fill="#8b4b32"><circle cx="125" cy="305" r="5"/><circle cx="865" cy="148" r="5"/></g>
 <g fill="#315d78"><circle cx="125" cy="332" r="5"/><circle cx="865" cy="203" r="5"/></g>
 <g font-family="Arial,sans-serif" font-size="14" font-weight="700">
-<text x="145" y="294" fill="#8b4b32">China 0.492</text><text x="145" y="346" fill="#315d78">India 0.436</text>
+<text x="145" y="275" fill="#8b4b32">China 0.492</text><text x="145" y="346" fill="#315d78">India 0.436</text>
 <text x="850" y="132" text-anchor="end" fill="#8b4b32">China 0.813</text><text x="850" y="223" text-anchor="end" fill="#315d78">India 0.700</text>
 </g>
 <g font-family="Arial,sans-serif" font-size="13" fill="#623b2a">
