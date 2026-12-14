@@ -817,3 +817,24 @@ a {
 .article-tag { display:inline-block; padding:4px 8px; background:var(--surface); color:var(--accent); font:10px Arial,sans-serif; letter-spacing:.3px; }
 .writing-empty { color:var(--muted); font-style:italic; padding:24px 0; }
 @media(max-width:768px) { .research-areas-grid { grid-template-columns:1fr; } }
+
+/* ---------- HERO CREDENTIALS AND START HERE ---------- */
+.hero-intro { margin-bottom: 22px; }
+.hero-credentials { list-style: none; margin: 0 0 26px; padding: 0; max-width: 620px; }
+.hero-credentials li { position: relative; padding-left: 18px; margin-bottom: 8px; font-size: 15px; line-height: 1.6; color: var(--text); }
+.hero-credentials li::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 7px; height: 1px; background: var(--accent); }
+.hero-start { border-left: 3px solid var(--accent); padding: 4px 0 4px 16px; margin-bottom: 28px; max-width: 620px; }
+.hero-start-label { color: var(--accent); font: 700 11px Arial, sans-serif; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px; }
+.hero-start a { display: block; font-size: 16px; line-height: 1.5; margin-bottom: 6px; color: var(--heading); text-decoration: underline; text-decoration-color: rgba(98,59,42,0.35); text-underline-offset: 3px; }
+.hero-start a:hover { color: var(--accent); }
+@media (max-width: 768px) { .hero-credentials li { font-size: 14px; } .hero-start a { font-size: 15px; } }
+
+/* ---------- DATA FIGURES ---------- */
+.data-figure{margin:2rem 0 2.2rem;padding:1.35rem 1.4rem 1.1rem;border:1px solid #dedbd5;background:#fbfaf8}
+.research-article .data-figure h2{font-family:Georgia,serif;font-size:1.45rem;line-height:1.3;margin:0 0 .35rem}
+.data-figure .figure-deck{color:#625d57;font-size:.91rem;margin:.35rem 0 1rem}
+.data-figure svg{display:block;width:100%;height:auto}
+.research-article .data-figure .figure-source{font-size:.78rem;line-height:1.6;color:#716b64;margin:.8rem 0 0}
+.research-article .data-figure .figure-caveat{font-size:.83rem;line-height:1.6;color:#625d57;border-top:1px solid #ddd8d1;padding-top:.8rem;margin:.8rem 0 0}
+.article-asof{color:var(--muted);font:12px Arial,sans-serif;margin:-24px 0 32px}
+@media(max-width:600px){.data-figure{padding:1rem}.research-article .data-figure h2{font-size:1.25rem}}
