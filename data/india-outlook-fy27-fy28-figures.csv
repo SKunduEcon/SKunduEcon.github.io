@@ -1,0 +1,32 @@
+figure,series,period,value,unit,note
+1,actual,Q1 FY27,7.8,% yoy real GDP,MoSPI 30 Nov 2026
+1,actual,Q2 FY27,7.9,% yoy real GDP,MoSPI 30 Nov 2026
+1,rbi,Q3 FY27,7.5,% yoy real GDP,RBI 4 Dec 2026
+1,rbi,Q4 FY27,7.1,% yoy real GDP,RBI 4 Dec 2026
+1,rbi,Q1 FY28,7.2,% yoy real GDP,RBI 4 Dec 2026
+1,rbi,Q2 FY28,7.3,% yoy real GDP,RBI 4 Dec 2026
+1,author,Q3 FY27,7.2,% yoy real GDP,author projection 22 Dec 2026
+1,author,Q4 FY27,6.7,% yoy real GDP,author projection 22 Dec 2026
+1,author,Q1 FY28,6.6,% yoy real GDP,author projection 22 Dec 2026
+1,author,Q2 FY28,6.7,% yoy real GDP,author projection 22 Dec 2026
+1,author,Q3 FY28,6.9,% yoy real GDP,author projection 22 Dec 2026
+1,author,Q4 FY28,7.0,% yoy real GDP,author projection 22 Dec 2026
+2,actual,Q1 FY27,3.9,% yoy CPI,derived from RBI FY27 5.3 and quarterly path
+2,actual,Q2 FY27,4.9,% yoy CPI,as reported with Q2 GDP release
+2,actual,Q3 FY27 (Oct-Nov),6.13,% yoy CPI,average of Oct 6.09 and Nov 6.17
+2,rbi,Q3 FY27,6.3,% yoy CPI,RBI 4 Dec 2026
+2,rbi,Q4 FY27,6.1,% yoy CPI,RBI 4 Dec 2026
+2,rbi,Q1 FY28,5.8,% yoy CPI,RBI 4 Dec 2026
+2,rbi,Q2 FY28,5.3,% yoy CPI,RBI 4 Dec 2026
+2,author,Q3 FY27,6.3,% yoy CPI,author projection 22 Dec 2026
+2,author,Q4 FY27,6.4,% yoy CPI,author projection 22 Dec 2026
+2,author,Q1 FY28,5.9,% yoy CPI,author projection 22 Dec 2026
+2,author,Q2 FY28,5.2,% yoy CPI,author projection 22 Dec 2026
+2,author,Q3 FY28,4.6,% yoy CPI,author projection 22 Dec 2026
+2,author,Q4 FY28,4.4,% yoy CPI,author projection 22 Dec 2026
+3,current account balance,H1 FY27,-25.4,US$ billion,RBI: Q1 -6.2 and Q2 -19.2
+3,net NRI deposits,H1 FY27,125.6,US$ billion,RBI 4 Dec 2026
+3,net ECB,H1 FY27,10.9,US$ billion,RBI 4 Dec 2026
+3,net FDI,H1 FY27,9.5,US$ billion,RBI 4 Dec 2026
+3,other capital flows net,H1 FY27,-53.8,US$ billion,derived: net capital inflows 92.2 less items above
+3,overall balance,H1 FY27,66.8,US$ billion,derived: net capital inflows 92.2 less CAD 25.4
