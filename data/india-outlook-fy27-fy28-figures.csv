@@ -5,28 +5,59 @@ figure,series,period,value,unit,note
 1,rbi,Q4 FY27,7.1,% yoy real GDP,RBI 4 Dec 2026
 1,rbi,Q1 FY28,7.2,% yoy real GDP,RBI 4 Dec 2026
 1,rbi,Q2 FY28,7.3,% yoy real GDP,RBI 4 Dec 2026
-1,author,Q3 FY27,7.2,% yoy real GDP,author projection 22 Dec 2026
-1,author,Q4 FY27,6.7,% yoy real GDP,author projection 22 Dec 2026
-1,author,Q1 FY28,6.6,% yoy real GDP,author projection 22 Dec 2026
-1,author,Q2 FY28,6.7,% yoy real GDP,author projection 22 Dec 2026
-1,author,Q3 FY28,6.9,% yoy real GDP,author projection 22 Dec 2026
-1,author,Q4 FY28,7.0,% yoy real GDP,author projection 22 Dec 2026
-2,actual,Q1 FY27,3.9,% yoy CPI,derived from RBI FY27 5.3 and quarterly path
-2,actual,Q2 FY27,4.9,% yoy CPI,as reported with Q2 GDP release
-2,actual,Q3 FY27 (Oct-Nov),6.13,% yoy CPI,average of Oct 6.09 and Nov 6.17
+1,author central,Q3 FY27,7.5,% yoy real GDP,RBI path plus channel adjustments
+1,author central,Q4 FY27,6.53,% yoy real GDP,RBI path plus channel adjustments
+1,author central,Q1 FY28,6.8,% yoy real GDP,RBI path plus channel adjustments
+1,author central,Q2 FY28,7.13,% yoy real GDP,RBI path plus channel adjustments
+1,author central,Q3 FY28,7.1,% yoy real GDP,RBI path plus channel adjustments
+1,author central,Q4 FY28,7.1,% yoy real GDP,RBI path plus channel adjustments
+1,author low,Q3 FY27,7.5,% yoy real GDP,sensitivity range
+1,author low,Q4 FY27,5.59,% yoy real GDP,sensitivity range
+1,author low,Q1 FY28,6.2,% yoy real GDP,sensitivity range
+1,author low,Q2 FY28,6.83,% yoy real GDP,sensitivity range
+1,author low,Q3 FY28,6.8,% yoy real GDP,sensitivity range
+1,author low,Q4 FY28,6.8,% yoy real GDP,sensitivity range
+1,author high,Q3 FY27,7.5,% yoy real GDP,sensitivity range
+1,author high,Q4 FY27,6.78,% yoy real GDP,sensitivity range
+1,author high,Q1 FY28,7.15,% yoy real GDP,sensitivity range
+1,author high,Q2 FY28,7.4,% yoy real GDP,sensitivity range
+1,author high,Q3 FY28,7.4,% yoy real GDP,sensitivity range
+1,author high,Q4 FY28,7.4,% yoy real GDP,sensitivity range
+2,actual,Q1 FY27,3.93,% yoy CPI,average of Apr-Jun monthly CPI
+2,actual,Q2 FY27,4.94,% yoy CPI,average of Jul-Sep monthly CPI
 2,rbi,Q3 FY27,6.3,% yoy CPI,RBI 4 Dec 2026
 2,rbi,Q4 FY27,6.1,% yoy CPI,RBI 4 Dec 2026
 2,rbi,Q1 FY28,5.8,% yoy CPI,RBI 4 Dec 2026
 2,rbi,Q2 FY28,5.3,% yoy CPI,RBI 4 Dec 2026
-2,author,Q3 FY27,6.3,% yoy CPI,author projection 22 Dec 2026
-2,author,Q4 FY27,6.4,% yoy CPI,author projection 22 Dec 2026
-2,author,Q1 FY28,5.9,% yoy CPI,author projection 22 Dec 2026
-2,author,Q2 FY28,5.2,% yoy CPI,author projection 22 Dec 2026
-2,author,Q3 FY28,4.6,% yoy CPI,author projection 22 Dec 2026
-2,author,Q4 FY28,4.4,% yoy CPI,author projection 22 Dec 2026
-3,current account balance,H1 FY27,-25.4,US$ billion,RBI: Q1 -6.2 and Q2 -19.2
-3,net NRI deposits,H1 FY27,125.6,US$ billion,RBI 4 Dec 2026
-3,net ECB,H1 FY27,10.9,US$ billion,RBI 4 Dec 2026
-3,net FDI,H1 FY27,9.5,US$ billion,RBI 4 Dec 2026
-3,other capital flows net,H1 FY27,-53.8,US$ billion,derived: net capital inflows 92.2 less items above
-3,overall balance,H1 FY27,66.8,US$ billion,derived: net capital inflows 92.2 less CAD 25.4
+2,author central,Q3 FY27,6.14,% yoy CPI,food and non-food decomposition
+2,author central,Q4 FY27,6.05,% yoy CPI,food and non-food decomposition
+2,author central,Q1 FY28,5.8,% yoy CPI,food and non-food decomposition
+2,author central,Q2 FY28,5.02,% yoy CPI,food and non-food decomposition
+2,author central,Q3 FY28,4.42,% yoy CPI,food and non-food decomposition
+2,author central,Q4 FY28,4.2,% yoy CPI,food and non-food decomposition
+2,author low,Q3 FY27,6.14,% yoy CPI,food and non-food decomposition
+2,author low,Q4 FY27,5.45,% yoy CPI,food and non-food decomposition
+2,author low,Q1 FY28,5.18,% yoy CPI,food and non-food decomposition
+2,author low,Q2 FY28,4.38,% yoy CPI,food and non-food decomposition
+2,author low,Q3 FY28,3.78,% yoy CPI,food and non-food decomposition
+2,author low,Q4 FY28,3.56,% yoy CPI,food and non-food decomposition
+2,author high,Q3 FY27,6.14,% yoy CPI,food and non-food decomposition
+2,author high,Q4 FY27,6.64,% yoy CPI,food and non-food decomposition
+2,author high,Q1 FY28,6.44,% yoy CPI,food and non-food decomposition
+2,author high,Q2 FY28,5.68,% yoy CPI,food and non-food decomposition
+2,author high,Q3 FY28,5.11,% yoy CPI,food and non-food decomposition
+2,author high,Q4 FY28,4.91,% yoy CPI,food and non-food decomposition
+3,taylor headline,low,5.81,% policy rate,
+3,taylor headline,high,6.81,% policy rate,
+3,taylor headline,centre,6.31,% policy rate,
+3,taylor core,low,5.4,% policy rate,
+3,taylor core,high,6.4,% policy rate,
+3,taylor core,centre,5.9,% policy rate,
+4,current account,H1 FY27,-25.4,US$ billion,RBI
+4,FDI,H1 FY27,9.5,US$ billion,RBI
+4,FPI,H1 FY27,-9.3,US$ billion,RBI
+4,NRI deposits,H1 FY27,125.6,US$ billion,RBI
+4,ECB,H1 FY27,10.9,US$ billion,RBI
+4,other investment rest,H1 FY27,-30.1,US$ billion,derived: 106.4-125.6-10.9
+4,other items and errors,H1 FY27,-14.4,US$ billion,derived residual
+4,reserve increase,H1 FY27,66.8,US$ billion,RBI
