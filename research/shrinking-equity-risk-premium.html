@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fifty-six years of US valuations, earnings yields, Treasury yields and inflation across NBER business cycles show the equity risk premium near zero on a real basis, matched only at the dot-com peak, in a market more concentrated than at any time since the 1960s.">
+  <meta property="og:title" content="The Vanishing Cushion: America's Shrinking Equity Risk Premium">
+  <meta property="og:description" content="The CAPE earnings yield now sits below the 10-year TIPS yield. Only the 1999 to 2000 peak was thinner. What that has meant for the following decade, and for investors in a tech-concentrated market.">
+  <meta property="og:type" content="article">
+  <title>The Vanishing Cushion: America's Shrinking Equity Risk Premium | Shiny Kundu</title>
+  <link rel="stylesheet" href="../style.css?v=skecon-8">
+  <style>
+    .research-note{margin-top:2.5rem;padding-top:1.2rem;border-top:1px solid #d9d4cc}
+    .research-note li{margin:.6rem 0}
+    .figure-label{font:700 11px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#9a6b42;margin:0 0 .4rem}
+    .data-figure img{display:block;width:100%;height:auto}
+    .research-table td:last-child{min-width:0}
+    .research-table td.num,.research-table th.num{text-align:right;white-space:nowrap}
+    .research-table.compact th,.research-table.compact td{padding:8px 7px;font-size:12px}
+    .research-table.compact th{white-space:normal}
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container navbar">
+    <div class="brand-lockup">
+      <a class="logo" href="../index.html" aria-label="Shiny Kundu home"><span class="logo-monogram">S<span>K</span></span><span class="logo-word">ECON</span></a>
+      <div class="brand-identity"><span class="brand-name">Shiny Kundu</span><span class="brand-description">Economics &amp; Macro Strategy</span></div>
+    </div>
+    <nav class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="../writing.html">Writing</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="article-page">
+<article class="container research-article">
+  <p class="eyebrow">Global Macro &amp; Capital Markets · Valuation</p>
+  <h1>The Vanishing Cushion: America's Shrinking Equity Risk Premium</h1>
+  <p class="article-meta">By Shiny Kundu <span aria-hidden=true>|</span> 31 December 2026</p>
+  <p class="article-asof">Data as of 31 December 2026. Monthly averages to November 2026. S&amp;P 500 reported earnings to the third quarter of 2026, held at that level for October and November. Foreign equity holdings to the second quarter of 2026. NBER business cycle dates as published; no peak has been dated since the April 2020 trough.</p>
+
+  <div class="article-bottom-line"><strong>Abstract.</strong> The compensation investors receive for owning US equities rather than Treasuries has all but disappeared. In November 2026 the S&amp;P 500's cyclically adjusted earnings yield, the inverse of Robert Shiller's CAPE, was 2.62 per cent, while the 10-year Treasury Inflation-Protected Security yielded 2.77 per cent. On this real-for-real comparison the premium was minus 0.15 percentage points, lower than in all but 20 months since 1982, nineteen of them at the 1999 to 2000 peak. The compression since December 2021 has come almost entirely from the bond side: the real 10-year yield has risen 3.76 points while the CAPE has not moved. Over 56 years of monthly data, a thin starting premium has been followed by thin or negative excess returns over the next decade, and the premium has rebuilt itself in recessions, mostly through falling yields. Today the cushion is thinner than at any NBER cycle peak since 1990, and it rests on an index in which ten companies carry close to 40 per cent of the weight. The popular nominal comparison, the earnings yield less the nominal 10-year yield, reads only mildly stretched; it mixes a real return with a nominal one and should not be relied on.</div>
+
+  <h2>1. The argument in one chart</h2>
+  <figure class="data-figure">
+    <p class="figure-label">Figure 1</p>
+    <h2>Stocks now yield less than inflation-protected Treasuries</h2>
+    <p class="figure-deck">The CAPE earnings yield (blue) against the real 10-year Treasury yield (red), monthly from January 1982 to November 2026. The real yield is the 10-year TIPS yield from January 2003; before that it is the nominal 10-year yield less the Federal Reserve Bank of Cleveland's model estimate of expected inflation over ten years (dashed). The shaded gap is the equity risk premium on a real basis; it turned negative in September 2026 for the first time since November 2000.</p>
+    <img src="shrinking-equity-risk-premium/fig1_lead_premium.svg" alt="Line chart from 1982 to 2026: the CAPE earnings yield has fallen from about 13 per cent to 2.6 per cent, while the real 10-year Treasury yield, after falling below zero in 2012 and 2020 to 2021, has risen to 2.8 per cent, closing the gap between them" width="860" height="580">
+    <p class="figure-source">Sources: Robert Shiller, monthly S&amp;P composite price and earnings [<sup><a href="#ref-01">1</a></sup>]; Federal Reserve H.15, 10-year TIPS constant maturity [<sup><a href="#ref-03">3</a></sup>]; Federal Reserve H.15, 10-year Treasury constant maturity [<sup><a href="#ref-02">2</a></sup>]; Federal Reserve Bank of Cleveland, 10-year expected inflation [<sup><a href="#ref-05">5</a></sup>]; NBER [<sup><a href="#ref-06">6</a></sup>]. Author's calculations. Figure data: <a href="../data/shrinking-equity-risk-premium-monthly.csv">shrinking-equity-risk-premium-monthly.csv</a>.</p>
+  </figure>
+  <p>The equity risk premium is the extra return investors expect for holding stocks instead of a safe government bond. It cannot be observed directly, so practitioners estimate it from prices. The cleanest estimate compares like with like. An earnings yield is a real quantity: corporate earnings rise with the price level over time, so the yield on a share is a claim on a real stream of income. A TIPS yield is also real. The difference between the two is therefore a real premium, and in November 2026 it was below zero.</p>
+  <p>That is the central fact of this paper. The rest of it sets out how the premium is measured, how it has behaved through the last eight US business cycles, what similar readings have implied for the decade that followed, and why the concentration of the US market in a handful of technology companies makes the thin cushion matter more, not less, for investors in the United States and abroad.</p>
+
+  <h2>2. Data and measures</h2>
+  <p>All series are monthly. Valuation data begin in 1871 and the analysis uses January 1970 to November 2026, 56 years and 11 months, for the charts, with the longer history used where the question calls for it.</p>
+  <ul>
+    <li><strong>Equity price and earnings.</strong> Robert Shiller's monthly S&amp;P Composite series, which is the S&amp;P 500 from March 1957: monthly averages of daily closing prices, and trailing twelve-month reported (GAAP) earnings, interpolated from quarterly figures. [<sup><a href="#ref-01">1</a></sup>] The latest reported earnings are for the third quarter of 2026, $295.52 per index share; the October and November earnings yields hold that figure constant.</li>
+    <li><strong>Valuation ratios.</strong> The trailing price-earnings ratio is price over twelve-month reported earnings. The CAPE is the real price over the average of real earnings in the previous ten years, deflated by the CPI. [<sup><a href="#ref-11">11</a></sup>] The calculation reproduces Shiller's published CAPE with an average absolute difference of 0.05 across 1,751 months, the small gaps reflecting the CPI series used.</li>
+    <li><strong>Risk-free rate.</strong> The 10-year Treasury constant-maturity yield from the Federal Reserve's H.15 release, April 1953 onwards, and Shiller's long-term government bond yield before that. [<sup><a href="#ref-02">2</a></sup>] The real risk-free rate is the 10-year TIPS constant-maturity yield, also from H.15, from January 2003. [<sup><a href="#ref-03">3</a></sup>]</li>
+    <li><strong>Inflation.</strong> The BLS consumer price index for all urban consumers, not seasonally adjusted. [<sup><a href="#ref-04">4</a></sup>] BLS published no October 2025 index because of the federal government shutdown; that month is interpolated linearly. Expected inflation over ten years, used to build a real yield before TIPS existed, is the Federal Reserve Bank of Cleveland's model estimate, available from January 1982. [<sup><a href="#ref-05">5</a></sup>]</li>
+    <li><strong>Business cycles.</strong> NBER reference dates; recessions are shaded from the peak month to the trough month. [<sup><a href="#ref-06">6</a></sup>]</li>
+  </ul>
+  <p>Three measures of the premium are used throughout, because they answer different questions and disagree today:</p>
+  <ul>
+    <li><strong>The nominal gap:</strong> the trailing earnings yield less the nominal 10-year yield. This is the comparison often called the Fed model. It is simple and widely quoted, but it subtracts a nominal bond yield from a real earnings yield, so it treats high inflation as if it made stocks cheap. Modigliani and Cohn identified this error in 1979, and Asness showed in 2003 that the nominal gap has no reliable power to forecast long-term real stock returns. [<sup><a href="#ref-12">12</a></sup>] [<sup><a href="#ref-13">13</a></sup>]</li>
+    <li><strong>The excess CAPE yield:</strong> the CAPE earnings yield less a real 10-year yield equal to the nominal yield minus annualised CPI inflation over the previous ten years. This is the measure Shiller, Black and Jivraj introduced in 2020. [<sup><a href="#ref-14">14</a></sup>] Its advantage is length: it runs back to 1881. Its weakness is that past inflation is a poor guide to expected inflation after an inflation shock. The calculation here matches the excess CAPE yield published from Shiller's data to within 0.02 points in nine of ten months checked between 2021 and 2025. [<sup><a href="#ref-15">15</a></sup>]</li>
+    <li><strong>The market real premium:</strong> the CAPE earnings yield less a market real yield, the TIPS yield from 2003 and the nominal yield less Cleveland Fed expected inflation from 1982 to 2002. This is the preferred measure: both sides are real, and the real yield is the one investors can actually lock in.</li>
+  </ul>
+
+  <h2>3. Where the premium stands</h2>
+<div class="table-wrap"><table class="research-table"><thead><tr><th>Measure, November 2026</th><th class="num">Value</th><th class="num">Median</th><th class="num">Percentile</th><th class="num">Since</th></tr></thead><tbody>
+<tr><td>Trailing P/E</td><td class="num">25.0</td><td class="num">18.7</td><td class="num">79th</td><td class="num">Jan 1970</td></tr>
+<tr><td>Shiller CAPE</td><td class="num">38.1</td><td class="num">21.3</td><td class="num">94th</td><td class="num">Jan 1970</td></tr>
+<tr><td>Shiller CAPE, full history</td><td class="num">38.1</td><td class="num">16.6</td><td class="num">98th</td><td class="num">Jan 1881</td></tr>
+<tr><td>10-year TIPS yield, %</td><td class="num">2.77</td><td class="num">1.09</td><td class="num">99th</td><td class="num">Jan 2003</td></tr>
+<tr><td>Nominal gap (earnings yield less nominal 10-year), points</td><td class="num">−0.97</td><td class="num">−0.38</td><td class="num">37th</td><td class="num">Jan 1970</td></tr>
+<tr><td>Excess CAPE yield, points</td><td class="num">1.02</td><td class="num">3.02</td><td class="num">11th</td><td class="num">Jan 1970</td></tr>
+<tr><td>Market real premium, points</td><td class="num">−0.15</td><td class="num">2.17</td><td class="num">4th</td><td class="num">Jan 1982</td></tr>
+<tr><td>CAPE yield less TIPS yield, points</td><td class="num">−0.15</td><td class="num">2.95</td><td class="num">lowest but one</td><td class="num">Jan 2003</td></tr>
+</tbody></table></div>
+  <p class="figure-source" style="margin-top:-12px">Table 1. Valuation, the real risk-free rate and three premium measures in November 2026. Percentile is the share of months since the start date with a lower value. Sources as for Figure 1. Author's calculations.</p>
+  <p>Read together, the table makes one point plainly. Valuations are high but, on the trailing P/E, not unprecedented. What is unusual is the combination of a high multiple with the highest real risk-free rate in nearly two decades: the October and November 2026 TIPS yields, 2.78 and 2.77 per cent, are the highest monthly averages since November 2008. An investor can now earn close to 2.8 per cent a year above inflation for ten years from the US government, which is more than the 2.6 per cent cyclically adjusted earnings yield on the S&amp;P 500.</p>
+  <p>The market real premium has been lower than today in only 20 months since 1982: the 19 months from May 1999 to November 2000, and October 2026, when it touched minus 0.28. It first turned negative in this cycle in September 2026. Its low was minus 1.09 in January 2000, with the CAPE at 43.6. The comparison with 2000 is instructive rather than alarming. The dot-com peak combined a higher multiple with a real yield of around 3.4 per cent; today's premium is similar because a lower multiple meets a real yield that has risen far and fast.</p>
+
+  <h2>4. Fifty-six years of valuations</h2>
+  <figure class="data-figure">
+    <p class="figure-label">Figure 2</p>
+    <h2>Valuations are in the top 6 per cent of the past 56 years</h2>
+    <p class="figure-deck">The Shiller CAPE and the trailing price-earnings ratio of the S&amp;P 500, monthly from January 1970 to November 2026. The trailing ratio is capped at 50 for display; it reached 124 in May 2009 when reported earnings collapsed. Shaded bands are NBER recessions.</p>
+    <img src="shrinking-equity-risk-premium/fig2_pe_cape.svg" alt="Line chart from 1970 to 2026 of the Shiller CAPE and the trailing P/E: the CAPE rose from under 10 in the early 1980s to 44 in 1999, fell, and has climbed back to 38" width="860" height="560" loading="lazy">
+    <p class="figure-source">Sources: Robert Shiller [<sup><a href="#ref-01">1</a></sup>]; BLS CPI [<sup><a href="#ref-04">4</a></sup>]; NBER [<sup><a href="#ref-06">6</a></sup>]. Author's calculations.</p>
+  </figure>
+  <p>The CAPE has spent the past 56 years in three regimes: single digits in the inflationary late 1970s and early 1980s, a climb to 44 in December 1999, and a range of roughly 20 to 40 since, apart from the 2008 to 2009 crash, when it fell to 13.4 in March 2009. The November 2026 reading of 38.1 is higher than in 94 per cent of months since 1970 and 98 per cent since 1881. The trailing P/E, at 25.0, is less extreme because reported earnings have grown unusually fast: real trailing earnings rose 8.6 per cent a year over the ten years to November 2026, against 3.1 per cent a year since January 1970. The CAPE smooths over that surge, which is both its strength and the main objection to it. If the past decade's earnings growth persists, the CAPE overstates how expensive stocks are; if margins and growth revert, it does not.</p>
+  <p>Valuation multiples have fallen in five of the eight recessions since 1969, but not in all of them. The CAPE fell from 25.9 to 16.5 between the December 2007 peak and the June 2009 trough and from 14.6 to 10.2 in 1973 to 1975, but was essentially unchanged through the 1980, 1981 to 1982 and 1990 to 1991 recessions (Table 2).</p>
+
+  <h2>5. The risk-free rate, inflation and the nominal illusion</h2>
+  <figure class="data-figure">
+    <p class="figure-label">Figure 3</p>
+    <h2>The nominal comparison hides how thin the cushion is</h2>
+    <p class="figure-deck">The S&amp;P 500 trailing earnings yield and the nominal 10-year Treasury yield, monthly from January 1970 to November 2026. Shaded bands are NBER recessions.</p>
+    <img src="shrinking-equity-risk-premium/fig3_fed_model.svg" alt="Line chart from 1970 to 2026: the earnings yield and the nominal 10-year yield move together over long periods; in November 2026 the earnings yield is 4.00 per cent and the 10-year yield 4.97 per cent" width="860" height="560" loading="lazy">
+    <p class="figure-source">Sources: Robert Shiller [<sup><a href="#ref-01">1</a></sup>]; Federal Reserve H.15 [<sup><a href="#ref-02">2</a></sup>]; NBER [<sup><a href="#ref-06">6</a></sup>]. Author's calculations.</p>
+  </figure>
+  <p>The trailing earnings yield of 4.00 per cent sits about one point below the nominal 10-year yield of 4.97 per cent. On the nominal comparison that is unremarkable: the gap has been lower in about 37 per cent of months since 1970, and it was below minus two points in about two-fifths of the months of the 1980s and a third of those of the 1990s. An investor using this yardstick would conclude that stocks are only modestly expensive relative to bonds.</p>
+  <p>That conclusion rests on the error Modigliani and Cohn described. In the 1980s the nominal yield carried a large inflation component that equity earnings would also capture over time, so a negative nominal gap did not mean equities offered a negative premium. Figure 4 separates the pieces.</p>
+  <figure class="data-figure">
+    <p class="figure-label">Figure 4</p>
+    <h2>The risk-free rate is now paying a real return again</h2>
+    <p class="figure-deck">The nominal 10-year Treasury yield, year-on-year CPI inflation and two real 10-year yields, monthly from January 1970 to November 2026: the nominal yield less the past ten years' inflation (Shiller's convention, dashed), and the market real yield (Cleveland Fed basis from 1982, TIPS from 2003). Shaded bands are NBER recessions.</p>
+    <img src="shrinking-equity-risk-premium/fig4_rates_inflation.svg" alt="Line chart from 1970 to 2026 of the 10-year yield, CPI inflation and two real yields; real yields fell below zero in 2020 and 2021 and have risen to 2.8 per cent on TIPS" width="860" height="560" loading="lazy">
+    <p class="figure-source">Sources: Federal Reserve H.15 [<sup><a href="#ref-02">2</a></sup>] [<sup><a href="#ref-03">3</a></sup>]; BLS CPI [<sup><a href="#ref-04">4</a></sup>]; Federal Reserve Bank of Cleveland [<sup><a href="#ref-05">5</a></sup>]; NBER [<sup><a href="#ref-06">6</a></sup>]. Author's calculations.</p>
+  </figure>
+  <p>Inflation ran at 3.68 per cent in the year to November 2026, and at 3.37 per cent a year over the past decade. The Cleveland Fed's estimate of expected inflation over the next ten years was lower, at 2.66 per cent. That difference matters for the excess CAPE yield: because Shiller's convention deducts past inflation, it puts today's real yield at 1.60 per cent, more than a point below the 2.77 per cent TIPS investors can actually buy. After an inflation shock, the backward-looking measure flatters equities. It is the reason the excess CAPE yield (1.02) looks less extreme than the market real premium (minus 0.15).</p>
+  <p>The more important shift is the level of real yields. From mid-2011 to the end of 2021 the TIPS yield was below one per cent in all but three months, and from July 2020 to December 2021 it averaged minus 0.92 per cent. In that world a CAPE of 34 to 38 still left a premium of 3.5 to 4 points. The same multiple against a 2.8 per cent real yield leaves none. Between December 2021 and November 2026 the market real premium fell from 3.62 to minus 0.15 points. Over the same period the CAPE moved from 38.1 to 38.1 and the CAPE earnings yield from 2.63 to 2.62 per cent; the TIPS yield rose from minus 0.99 to 2.77 per cent. Equities have not repriced to the new real rate. Bonds have.</p>
+
+  <h2>6. Three measures, one direction</h2>
+  <figure class="data-figure">
+    <p class="figure-label">Figure 5</p>
+    <h2>Three measures of the premium, one direction</h2>
+    <p class="figure-deck">The nominal gap, the excess CAPE yield and the market real premium, in percentage points, monthly from January 1970 to November 2026. The market real premium starts in January 1982. Shaded bands are NBER recessions.</p>
+    <img src="shrinking-equity-risk-premium/fig5_three_measures.svg" alt="Line chart from 1970 to 2026 of three equity premium measures, all falling since 2021; the market real premium is at minus 0.15, the excess CAPE yield at 1.02 and the nominal gap at minus 0.97" width="860" height="560" loading="lazy">
+    <p class="figure-source">Sources as for Figures 1 to 4. Author's calculations.</p>
+  </figure>
+  <p>The three measures disagree about the level of the premium but agree on its direction. All three have fallen since the 2020 recession, and the two real measures have tracked each other closely since the early 1990s, separating only when realised and expected inflation diverge, as in the 1980s and again since 2022. The excess CAPE yield, at 1.02 points, is lower than in 89 per cent of months since 1970; the market real premium, at minus 0.15, is lower than in 96 per cent of months since 1982. Only the nominal gap reads as ordinary, for the reason given above.</p>
+
+  <h2>7. The premium across NBER business cycles</h2>
+<div class="table-wrap"><table class="research-table compact"><thead><tr><th>NBER peak</th><th>Trough</th><th class="num">CAPE at peak</th><th class="num">CAPE at trough</th><th class="num">10-year yield at peak, %</th><th class="num">Change to trough, points</th><th class="num">Excess CAPE yield at peak</th><th class="num">At trough</th><th class="num">Market real premium at peak</th><th class="num">At trough</th></tr></thead><tbody>
+<tr><td>Dec 1969</td><td>Nov 1970</td><td class="num">17.3</td><td class="num">14.9</td><td class="num">7.65</td><td class="num">−0.81</td><td class="num">0.65</td><td class="num">2.74</td><td class="num">n/a</td><td class="num">n/a</td></tr>
+<tr><td>Nov 1973</td><td>Mar 1975</td><td class="num">14.6</td><td class="num">10.2</td><td class="num">6.73</td><td class="num">+1.00</td><td class="num">4.18</td><td class="num">7.46</td><td class="num">n/a</td><td class="num">n/a</td></tr>
+<tr><td>Jan 1980</td><td>Jul 1980</td><td class="num">8.8</td><td class="num">8.9</td><td class="num">10.80</td><td class="num">−0.55</td><td class="num">8.01</td><td class="num">8.84</td><td class="num">n/a</td><td class="num">n/a</td></tr>
+<tr><td>Jul 1981</td><td>Nov 1982</td><td class="num">8.4</td><td class="num">8.4</td><td class="num">14.28</td><td class="num">−3.73</td><td class="num">6.03</td><td class="num">10.16</td><td class="num">n/a</td><td class="num">6.14</td></tr>
+<tr><td>Jul 1990</td><td>Mar 1991</td><td class="num">17.8</td><td class="num">17.8</td><td class="num">8.47</td><td class="num">−0.36</td><td class="num">1.82</td><td class="num">1.81</td><td class="num">1.02</td><td class="num">1.37</td></tr>
+<tr><td>Mar 2001</td><td>Nov 2001</td><td class="num">32.2</td><td class="num">30.0</td><td class="num">4.89</td><td class="num">−0.24</td><td class="num">0.92</td><td class="num">1.24</td><td class="num">0.72</td><td class="num">1.08</td></tr>
+<tr><td>Dec 2007</td><td>Jun 2009</td><td class="num">25.9</td><td class="num">16.5</td><td class="num">4.10</td><td class="num">−0.38</td><td class="num">2.44</td><td class="num">4.98</td><td class="num">2.07</td><td class="num">4.20</td></tr>
+<tr><td>Feb 2020</td><td>Apr 2020</td><td class="num">30.6</td><td class="num">25.9</td><td class="num">1.50</td><td class="num">−0.84</td><td class="num">3.55</td><td class="num">4.84</td><td class="num">3.38</td><td class="num">4.32</td></tr>
+<tr><td><strong>Nov 2026</strong></td><td>no peak dated</td><td class="num"><strong>38.1</strong></td><td class="num"></td><td class="num"><strong>4.97</strong></td><td class="num"></td><td class="num"><strong>1.02</strong></td><td class="num"></td><td class="num"><strong>−0.15</strong></td><td class="num"></td></tr>
+</tbody></table></div>
+  <p class="figure-source" style="margin-top:-12px">Table 2. Valuation, the 10-year yield and the equity premium at each NBER peak and trough since 1969, monthly averages, and November 2026. Premiums in percentage points. Sources as for Figure 1. Author's calculations.</p>
+  <figure class="data-figure">
+    <p class="figure-label">Figure 6</p>
+    <h2>On the market measure, the premium is below every cycle peak since 1990</h2>
+    <p class="figure-deck">The excess CAPE yield and the market real premium in the month of each NBER business-cycle peak since 1969, and in November 2026, in percentage points. The market real premium is not available before 1982.</p>
+    <img src="shrinking-equity-risk-premium/fig6_premium_at_peaks.svg" alt="Bar chart of the equity premium at each NBER peak since 1969: the market real premium was 1.0 in 1990, 0.7 in 2001, 2.1 in 2007 and 3.4 in 2020, against minus 0.15 in November 2026" width="860" height="520" loading="lazy">
+    <p class="figure-source">Sources as for Figure 1. Author's calculations.</p>
+  </figure>
+  <p>Three regularities stand out across the eight recessions since 1969.</p>
+  <ul>
+    <li><strong>Recessions rebuild the premium.</strong> The excess CAPE yield was higher at the trough than at the peak in seven of eight recessions, and unchanged in 1990 to 1991. Since 1970 it has averaged 5.1 points in recession months against 3.4 points in expansion months.</li>
+    <li><strong>Mostly through bonds, sometimes through prices.</strong> The 10-year yield fell in seven of the eight recessions, by 3.73 points in 1981 to 1982. The exception, 1973 to 1975, is the inflationary case, and there the premium was rebuilt the harder way: the CAPE fell from 14.6 to 10.2. In 2007 to 2009 both channels worked, with the CAPE falling from 25.9 to 16.5.</li>
+    <li><strong>Late-cycle cushions are usually thin, but not this thin.</strong> The cushion entering a recession has varied widely, from 0.65 points on the excess CAPE yield in December 1969 to 8.0 points in January 1980. On the market real premium, available since 1982, the thinnest peak reading was 0.72 points in March 2001. November 2026 is below every one of them.</li>
+  </ul>
+  <p>The implication for a strategist is uncomfortable. If the next recession follows the usual pattern, a fall in Treasury yields will rebuild part of the premium and bonds will cushion balanced portfolios, as they did in every recession in the companion study of post-war cycles on this site. [<sup><a href="#ref-16">16</a></sup>] But with inflation still at 3.7 per cent, the 1973 to 1975 pattern, in which yields rose and the premium was restored through lower equity prices, cannot be ruled out.</p>
+
+  <h2>8. What a thin premium has meant for the following decade</h2>
+  <figure class="data-figure">
+    <p class="figure-label">Figure 7</p>
+    <h2>A thin starting premium has led to thin excess returns</h2>
+    <p class="figure-deck">Each dot is a start month from January 1881 to November 2016. The horizontal axis is the excess CAPE yield in that month; the vertical axis is the annualised total return on the S&amp;P Composite less the annualised total return on a 10-year Treasury over the following ten years. The dashed line is a least-squares fit across all start months. The red line marks November 2026.</p>
+    <img src="shrinking-equity-risk-premium/fig7_forward_returns.svg" alt="Scatter chart of the starting excess CAPE yield against the following ten-year excess return of stocks over Treasuries, showing a positive relationship; start months with a yield near one point clustered around zero or negative excess returns after 1950" width="860" height="580" loading="lazy">
+    <p class="figure-source">Sources: Robert Shiller [<sup><a href="#ref-01">1</a></sup>]; Federal Reserve H.15 [<sup><a href="#ref-02">2</a></sup>]; BLS CPI [<sup><a href="#ref-04">4</a></sup>]. Stock returns reinvest dividends monthly; the Treasury return is a constant-maturity 10-year par bond rolled monthly. Author's calculations.</p>
+  </figure>
+<div class="table-wrap"><table class="research-table"><thead><tr><th>Excess CAPE yield at start, points</th><th class="num">Start months</th><th class="num">Median excess return, % a year</th><th class="num">Share negative</th><th class="num">Median real equity return, % a year</th></tr></thead><tbody>
+<tr><td>Below 0</td><td class="num">19</td><td class="num">−6.9</td><td class="num">100%</td><td class="num">−3.1</td></tr>
+<tr><td>0 to 1</td><td class="num">74</td><td class="num">−1.5</td><td class="num">68%</td><td class="num">0.4</td></tr>
+<tr><td>1 to 2</td><td class="num">142</td><td class="num">1.9</td><td class="num">24%</td><td class="num">4.9</td></tr>
+<tr><td>2 to 3</td><td class="num">125</td><td class="num">3.5</td><td class="num">2%</td><td class="num">4.9</td></tr>
+<tr><td>3 to 4</td><td class="num">119</td><td class="num">7.6</td><td class="num">0%</td><td class="num">9.2</td></tr>
+<tr><td>4 to 6</td><td class="num">103</td><td class="num">7.9</td><td class="num">1%</td><td class="num">10.3</td></tr>
+<tr><td>Above 6</td><td class="num">221</td><td class="num">5.4</td><td class="num">0%</td><td class="num">11.0</td></tr>
+</tbody></table></div>
+  <p class="figure-source" style="margin-top:-12px">Table 3. Ten-year returns by starting excess CAPE yield, start months January 1950 to November 2016. Excess return is stocks less 10-year Treasuries, annualised. Bands include their upper bound. Sources as for Figure 7. Author's calculations.</p>
+  <p>The starting premium has been a meaningful, if noisy, guide to the decade ahead. Across 1,631 start months since 1881 the correlation between the excess CAPE yield and the following ten-year excess return is 0.49; since 1950 it is 0.61. The fitted relationship puts the expected excess return at today's 1.02 points at about 2.6 per cent a year on the full sample and about 1.6 per cent a year on the post-1950 sample. Since 1950, start months with an excess CAPE yield between zero and one point were followed by a median excess return of minus 1.5 per cent a year, and by a negative one in 68 per cent of cases. On the market real premium, available only for start months from 1982 to 2016, the correlation is 0.66 and the fitted excess return at minus 0.15 points is about minus 1.0 per cent a year.</p>
+  <p>Three cautions apply, and they are not minor. First, overlapping ten-year windows mean the effective sample is small: the 137 post-1950 start months with an excess CAPE yield at or below 1.5 points fall mainly in three periods, 1965 to 1970, 1994 to 2002 and 2006 to 2007, plus a few months of 1991. Second, the post-1982 relationship is shaped heavily by the 1999 to 2000 starting point. Third, a valuation signal says nothing about timing; the premium was thin for most of 1995 to 2000, and equities rose strongly over those years before the following decade gave the gains back. The evidence supports a low expected excess return over a long horizon. It does not support a forecast of when, or whether, prices fall.</p>
+  <p>The swing since December 2020 is the argument of this paper in miniature. Then, the 10-year TIPS yield averaged minus 0.98 per cent and the market real premium stood at 3.94 points, so a thin earnings yield still looked generous against bonds. By November 2026 the premium had fallen to minus 0.15 points. Of the 4.09-point fall, 3.75 points came from the rise in the TIPS yield and only 0.34 points from the lower CAPE earnings yield. The same measure that once argued for equities over bonds now argues the other way, almost entirely because bonds have repriced.</p>
+
+  <h2>9. A premium concentrated in a few earnings streams</h2>
+  <p>The US equity market that offers this thin premium is also unusually concentrated. S&amp;P Dow Jones Indices reports that the ten largest companies made up almost 40 per cent of the S&amp;P 500 at the end of June 2025, the highest concentration since the mid-1960s, and that these ten entered the index at weights that summed to about 6 per cent. [<sup><a href="#ref-07">7</a></sup>] At the end of 2025 the so-called Magnificent Seven, NVIDIA, Microsoft, Apple, Alphabet, Amazon, Meta and Tesla, accounted for 34.9 per cent of the index's market value, up from 33.5 per cent a year earlier, and NVIDIA and Microsoft alone for 14 per cent. [<sup><a href="#ref-08">8</a></sup>]</p>
+<div class="table-wrap"><table class="research-table"><thead><tr><th>Ten years to June</th><th class="num">S&amp;P 500 price return, % a year</th><th class="num">Change in top-10 weight, points</th></tr></thead><tbody>
+<tr><td>1965 to 1975</td><td class="num">1.17</td><td class="num">−9.16</td></tr>
+<tr><td>1975 to 1985</td><td class="num">10.84</td><td class="num">−9.61</td></tr>
+<tr><td>1985 to 1995</td><td class="num">12.53</td><td class="num">−1.80</td></tr>
+<tr><td>1995 to 2005</td><td class="num">10.00</td><td class="num">+3.25</td></tr>
+<tr><td>2005 to 2015</td><td class="num">5.46</td><td class="num">−3.11</td></tr>
+<tr><td>2015 to 2025</td><td class="num">11.66</td><td class="num">+20.34</td></tr>
+</tbody></table></div>
+  <p class="figure-source" style="margin-top:-12px">Table 4. S&amp;P 500 price return and the change in the combined weight of the ten largest constituents, by decade. Source: S&amp;P Dow Jones Indices, Exhibit 5 in Edwards and Didio (2026). [<sup><a href="#ref-07">7</a></sup>]</p>
+  <p>Concentration changes the meaning of the index premium. A cap-weighted earnings yield is a weighted average, and the heaviest weights carry the lowest yields: S&amp;P Dow Jones Indices' estimated 2025 price-earnings ratio was 36.7 for the information technology sector against 26.0 for the S&amp;P 500, with sector operating earnings expected to grow 31.7 per cent in 2025 against 12.8 per cent for the index. [<sup><a href="#ref-09">9</a></sup>] The thin aggregate premium therefore embeds an assumption that a small group of companies will keep compounding earnings far faster than the rest of the market for long enough to justify their multiples. That may happen. But an investor who buys the index for diversification is, in practice, making a concentrated bet on that outcome.</p>
+  <p>History offers a cautionary parallel rather than a forecast. The last time the top ten held a comparable share, in the mid-1960s, the following decade brought a 1.17 per cent annual price return and a fall of more than nine points in the top-ten weight; the ten largest companies of June 1965 averaged a weight of 3.82 per cent then and 0.24 per cent by June 2025, and three of them went through bankruptcy along the way. [<sup><a href="#ref-07">7</a></sup>] That decade also brought an inflation shock, so concentration was not the only cause. The lesson is narrower: dominant companies have rarely stayed dominant for decades, and a premium that depends on their doing so is less secure than its aggregate level suggests.</p>
+
+  <h2>10. What it means for investors</h2>
+  <figure class="data-figure">
+    <p class="figure-label">Figure 8</p>
+    <h2>Foreign investors hold $22 trillion of US equities</h2>
+    <p class="figure-deck">The rest of the world's holdings of US corporate equities at market value, US$ trillion, from the Federal Reserve's Financial Accounts. Fourth-quarter values every five years to 2015, then annual, plus the first and second quarters of 2026.</p>
+    <img src="shrinking-equity-risk-premium/fig8_foreign_holdings.svg" alt="Line chart of foreign holdings of US equities, rising from under $1.5 trillion in 2000 to $5.4 trillion in 2015 and $22.2 trillion in mid-2026" width="860" height="500" loading="lazy">
+    <p class="figure-source">Source: Board of Governors of the Federal Reserve System, Financial Accounts of the United States (Z.1), table L.133. [<sup><a href="#ref-10">10</a></sup>]</p>
+  </figure>
+  <p>The thin premium is not only an American problem. Foreign investors held $22.2 trillion of US corporate equities in the second quarter of 2026, up from $5.4 trillion at the end of 2015 and $1.5 trillion at the end of 2000. [<sup><a href="#ref-10">10</a></sup>] US households' direct holdings of corporate equities reached $52.9 trillion in the third quarter of 2026, against $13.0 trillion at the end of 2015. [<sup><a href="#ref-17">17</a></sup>] Much of that money arrived through index funds and global benchmarks in which the US, and within it a handful of technology companies, carry a dominant weight. A pension fund in Europe, a sovereign fund in the Gulf and a retail investor in India buying a US index fund through an overseas platform now own, to a large degree, the same concentrated set of earnings streams, at the same thin premium.</p>
+  <p><strong>For institutional investors</strong>, the most important change is on the other side of the ledger. With 10-year TIPS yielding close to 2.8 per cent, a pension fund or insurer with liabilities linked to inflation can now lock in a real return that, for most of 2012 to 2021, was unavailable at any price. When the equity premium is near zero on a real basis, the case for holding equities above the level a liability-driven plan requires rests on growth assumptions rather than on valuation. That argues for revisiting strategic equity weights set when real yields were negative, for treating the concentration of the benchmark as a risk to be sized rather than accepted by default, and for testing portfolios against a 1973 to 1975 style recession in which yields rise and equities rerate together.</p>
+  <p><strong>For retail investors</strong>, the lesson is about expectations and diversification. The past decade's returns were built on a premium of three to four points and on real yields near zero; neither condition holds today. A low starting premium has historically meant a long-horizon excess return of around zero to two per cent a year over bonds, not the double-digit returns recent experience suggests. Regular investing spreads entry points but does not change the starting valuation. Investors outside the United States face two further considerations: currency, since the return in rupees, euros or yen depends on the dollar as well as on US stocks, and the hidden concentration of global index funds, where a single US technology company can outweigh entire national markets.</p>
+  <p>None of this is a call to abandon equities. Earnings can outgrow expectations, and the companies at the top of the index are among the most profitable ever built. But the margin for error, the cushion that has historically protected long-term equity investors from disappointment, is about as thin as it has been in 45 years.</p>
+
+  <h2>11. What would rebuild the cushion</h2>
+  <p>Arithmetic shows how much has to change. Restoring the market real premium to its median since 1982, 2.17 points, with the TIPS yield at 2.77 per cent, requires a CAPE earnings yield of 4.94 per cent. That can be reached by three routes, or a mixture of them:</p>
+  <ul>
+    <li><strong>Lower prices:</strong> a CAPE of 20.2, about 47 per cent below November 2026, at today's earnings and real yield.</li>
+    <li><strong>Lower real yields:</strong> a fall in the TIPS yield to 0.45 per cent at today's CAPE, which in practice would mean a recession or a return to financial repression.</li>
+    <li><strong>Higher earnings:</strong> an 88 per cent rise in ten-year average real earnings at today's prices. At the 5.6 per cent annual pace at which that average has grown over the past decade, this would take about eleven and a half years.</li>
+  </ul>
+  <p>The likeliest outcome is some of each, played out over a business cycle rather than a quarter. Strong earnings growth would rebuild the premium slowly; a recession would rebuild it quickly, mostly through bonds; an inflation shock would rebuild it painfully, through prices. What the arithmetic rules out is a quick return to the premium of the 2010s without one of these.</p>
+
+  <h2>12. Conclusion</h2>
+  <p>On a like-for-like real basis, the US equity risk premium is at zero. The 10-year TIPS yield exceeds the cyclically adjusted earnings yield of the S&amp;P 500, a condition seen only at the 1999 to 2000 peak in the past 45 years. The compression has come from the bond market, not from equity prices: real yields have risen almost four points since 2021 while the CAPE has stayed near 38. Across 56 years and eight recessions, the premium has rebuilt itself through falling yields or falling prices, and a thin starting premium has been followed by thin excess returns over the following decade. The concentration of the index in a few technology companies means that the premium, such as it is, depends on a narrow set of earnings streams continuing to beat expectations. For investors in the United States and abroad, the case for owning US equities now rests on growth rather than on value, and the risk-free alternative is, for the first time in nearly two decades, a genuine one.</p>
+
+  <h2>Limitations</h2>
+  <ul>
+    <li>The CAPE uses ten years of reported earnings. A structural rise in margins or earnings growth would make it overstate valuation; the trailing earnings yield of 4.00 per cent less the market real yield gives a premium of 1.23 points, higher than the CAPE-based measure but still lower than in 82 per cent of months since 1982.</li>
+    <li>Earnings yields are a proxy for expected real returns. They omit buybacks, earnings growth expectations and the gap between reported and operating earnings.</li>
+    <li>Before 2003 the market real yield relies on a model estimate of expected inflation, not a traded yield.</li>
+    <li>Ten-year forward returns use overlapping windows, so the statistical evidence is weaker than the number of start months suggests. The Treasury return is constructed from yields and ignores costs and taxes.</li>
+    <li>Concentration figures are those published by S&amp;P Dow Jones Indices, the latest dated June 2025 for the top-ten weight and December 2025 for the largest seven; they are not updated to November 2026.</li>
+  </ul>
+
+  <p class="article-disclaimer">This article is independent macroeconomic research for discussion, not investment advice. The monthly data behind the figures and tables are published with this article: <a href="../data/shrinking-equity-risk-premium-monthly.csv">shrinking-equity-risk-premium-monthly.csv</a>.</p>
+
+  <div class="research-note">
+    <h2>Sources and notes</h2>
+    <ol>
+      <li id="ref-01">Robert J. Shiller, online data: monthly S&amp;P composite price, dividends, earnings, CPI and long-term government bond yield, 1871 onwards. <a href="https://shillerdata.com/" target="_blank" rel="noopener">shillerdata.com</a>. Read from the copy maintained by Datahub. <a href="https://datahub.io/core/s-and-p-500" target="_blank" rel="noopener">Datahub</a>.</li>
+      <li id="ref-02">Board of Governors of the Federal Reserve System, H.15 Selected Interest Rates, 10-year Treasury constant maturity, monthly. <a href="https://www.federalreserve.gov/releases/h15/" target="_blank" rel="noopener">Federal Reserve</a>; <a href="https://fred.stlouisfed.org/series/GS10" target="_blank" rel="noopener">FRED GS10</a>.</li>
+      <li id="ref-03">Board of Governors of the Federal Reserve System, H.15 Selected Interest Rates, 10-year Treasury inflation-indexed constant maturity, monthly, January 2003 onwards. <a href="https://www.federalreserve.gov/releases/h15/" target="_blank" rel="noopener">Federal Reserve</a>; <a href="https://fred.stlouisfed.org/series/FII10" target="_blank" rel="noopener">FRED FII10</a>.</li>
+      <li id="ref-04">US Bureau of Labor Statistics, Consumer Price Index for All Urban Consumers, all items, not seasonally adjusted. <a href="https://www.bls.gov/cpi/" target="_blank" rel="noopener">BLS</a>; <a href="https://fred.stlouisfed.org/series/CPIAUCNS" target="_blank" rel="noopener">FRED CPIAUCNS</a>. On the missing October 2025 index: <a href="https://www.bls.gov/cpi/additional-resources/2025-federal-government-shutdown-impact-cpi.htm" target="_blank" rel="noopener">BLS</a>. Before 1913, Shiller's CPI series, chained to the BLS index at January 1913.</li>
+      <li id="ref-05">Federal Reserve Bank of Cleveland, Inflation Expectations: 10-year expected inflation, monthly, January 1982 onwards. <a href="https://www.clevelandfed.org/indicators-and-data/inflation-expectations" target="_blank" rel="noopener">Federal Reserve Bank of Cleveland</a>; <a href="https://fred.stlouisfed.org/series/EXPINF10YR" target="_blank" rel="noopener">FRED EXPINF10YR</a>.</li>
+      <li id="ref-06">National Bureau of Economic Research, US Business Cycle Expansions and Contractions. <a href="https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions" target="_blank" rel="noopener">NBER</a>.</li>
+      <li id="ref-07">Tim Edwards and Nick Didio, "In the Shadows of Giants: Navigating the Long-Term Dynamics of Performance and Concentration in U.S. Equities", S&amp;P Dow Jones Indices, April 2026, data as of 30 June 2025. <a href="https://www.spglobal.com/spdji/en/documents/research/research-in-the-shadows-of-giants.pdf" target="_blank" rel="noopener">S&amp;P Dow Jones Indices</a>.</li>
+      <li id="ref-08">S&amp;P Dow Jones Indices, Market Attributes: U.S. Equities, December 2025, data as of 31 December 2025. <a href="https://www.spglobal.com/spdji/en/documents/commentary/market-attributes-us-equities-202512.pdf" target="_blank" rel="noopener">S&amp;P Dow Jones Indices</a>.</li>
+      <li id="ref-09">As note 8, Exhibits 4 and 5: estimated 2025 price-earnings ratios and operating earnings growth for the S&amp;P 500 and the S&amp;P 500 Information Technology sector.</li>
+      <li id="ref-10">Board of Governors of the Federal Reserve System, Financial Accounts of the United States (Z.1), rest of the world, US corporate equities, asset, market value. <a href="https://www.federalreserve.gov/releases/z1/" target="_blank" rel="noopener">Federal Reserve</a>; <a href="https://fred.stlouisfed.org/series/BOGZ1LM263064105Q" target="_blank" rel="noopener">FRED BOGZ1LM263064105Q</a>.</li>
+      <li id="ref-11">John Y. Campbell and Robert J. Shiller, "Valuation Ratios and the Long-Run Stock Market Outlook", Journal of Portfolio Management 24(2), 1998, 11 to 26. <a href="https://doi.org/10.3905/jpm.24.2.11" target="_blank" rel="noopener">doi:10.3905/jpm.24.2.11</a>.</li>
+      <li id="ref-12">Franco Modigliani and Richard A. Cohn, "Inflation, Rational Valuation and the Market", Financial Analysts Journal 35(2), 1979, 24 to 44. <a href="https://doi.org/10.2469/faj.v35.n2.24" target="_blank" rel="noopener">doi:10.2469/faj.v35.n2.24</a>.</li>
+      <li id="ref-13">Clifford S. Asness, "Fight the Fed Model", Journal of Portfolio Management, Fall 2003. <a href="https://www.aqr.com/insights/research/journal-article/fight-the-fed-model" target="_blank" rel="noopener">AQR</a>.</li>
+      <li id="ref-14">Robert J. Shiller, Laurence Black and Farouk Jivraj, "CAPE and the COVID-19 Pandemic Effect", working paper, October 2020. <a href="https://doi.org/10.2139/ssrn.3714737" target="_blank" rel="noopener">doi:10.2139/ssrn.3714737</a>; and "Making Sense of Soaring Stock Prices", Project Syndicate, 30 November 2020. <a href="https://www.project-syndicate.org/commentary/making-sense-of-soaring-stock-prices-by-robert-j-shiller-et-al-2020-11" target="_blank" rel="noopener">Project Syndicate</a>.</li>
+      <li id="ref-15">Check against the excess CAPE yield published from Shiller's data, as displayed by YCharts (source: Robert Shiller), for May 2021, December 2021, March 2022, December 2022, June 2023, October 2023, September 2024, November 2024, January 2025 and June 2025. The largest difference, 0.12 points in June 2025, reflects later revisions to earnings or the CPI.</li>
+      <li id="ref-16">Shiny Kundu, <a href="us-business-cycles-markets.html">Markets Across Post-War US Business Cycles</a>, SK Econ, 24 December 2026, revised 27 December 2026.</li>
+      <li id="ref-17">Board of Governors of the Federal Reserve System, Financial Accounts of the United States (Z.1), households and nonprofit organizations, corporate equities, asset level. <a href="https://fred.stlouisfed.org/series/HNOCEAQ027S" target="_blank" rel="noopener">FRED HNOCEAQ027S</a>.</li>
+    </ol>
+  </div>
+</article>
+</main>
+<footer class="site-footer"><div class="container"><p>© 2026 Shiny Kundu | Economics · Markets · Ideas</p></div></footer>
+</body>
+</html>
